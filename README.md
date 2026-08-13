@@ -12,7 +12,7 @@ running end to end: a question getting auto-answered, a billing question
 escalating, and the n8n notification landing live.
 
 ---
-
+<img width="1920" height="1080" alt="Screenshot (1301)" src="https://github.com/user-attachments/assets/a2b46c5b-9d87-449c-ad74-b54bcb6c74e9" />
 <img width="1920" height="1080" alt="Screenshot (1300)" src="https://github.com/user-attachments/assets/2990ed53-3afd-41b9-a12a-7676c12d383c" />
 
 
