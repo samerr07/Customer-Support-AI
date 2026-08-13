@@ -13,6 +13,8 @@ escalating, and the n8n notification landing live.
 
 ---
 
+<img width="1920" height="1080" alt="Screenshot (1300)" src="https://github.com/user-attachments/assets/2990ed53-3afd-41b9-a12a-7676c12d383c" />
+
 
 
 ## Contents
